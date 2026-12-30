@@ -1,4 +1,4 @@
-# Arquivo JW 1.0.3 para Windows
+# Arquivo JW 1.0.4 para Windows
 
 ## Primeira utilização
 
@@ -16,6 +16,7 @@
 - Use Ctrl+N para criar e Ctrl+S para guardar no editor. O rascunho local recupera campos de texto. Guarde antes de sair para preservar também imagens, ligações e classificações.
 - Em **Imagens do item**, selecione vários ficheiros ou carregue um endereço direto de cada vez. Quando o site não autoriza a leitura, escolha uma cópia local. Arraste ou use Subir e Descer. **Tornar principal** não altera a sequência. Clique para ampliar, navegue com as setas e feche com Esc.
 - Para relacionar itens, expanda **Itens relacionados** e procure o título. **Categorias de consulta** permite indicar outras áreas sem classificar o item nelas.
+- No fim do item, use o livro para entrar no modo de leitura, a impressora para imprimir ou as duas folhas para copiar. O botão vermelho com o caixote do lixo pede confirmação antes de eliminar.
 - A− e A+ ajustam a letra. A escala fica guardada. O modo de leitura oculta a navegação.
 
 ## Importar o seu arquivo TXT

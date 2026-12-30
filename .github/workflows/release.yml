@@ -33,6 +33,10 @@ jobs:
           if grep -Eiv '\.(dll|exe|json|pyz|dat|txt)$' contents; then exit 1; fi
           echo "Windows x64 · [Guia de utilização](https://github.com/$GH_REPO/blob/main/GUIA.md)" > notes
           echo >> notes
+          if [[ "$tag" == v1.0.4 ]]; then
+            echo "Os botões no fim dos itens têm ícones e cores diferentes para facilitar a leitura, a impressão e a cópia. A opção Eliminar está identificada a vermelho." >> notes
+            echo >> notes
+          fi
           if [[ "$tag" == v1.0.3 ]]; then
             echo "A pesquisa realça as palavras no título e no texto. No item aberto use o contador, Anterior e Seguinte ou Shift+F3 e F3 para percorrer os resultados, também no modo de leitura." >> notes
             echo >> notes
