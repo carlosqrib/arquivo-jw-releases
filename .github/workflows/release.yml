@@ -38,7 +38,8 @@ jobs:
           echo '### SHA-256' >> notes
           sha256sum "$exe" "$zip" | sed 's/^/    /' >> notes
           gh release create "$tag" --target main --draft --title "Arquivo JW ${tag#v}" --notes-file notes "$exe" "$zip"
-          gh release view "$tag" --json assets > assets.json
+          id=$(gh release view "$tag" --json databaseId --jq '.databaseId')
+          gh api "repos/$GH_REPO/releases/$id" > assets.json
           for file in "$exe" "$zip"; do
             expected="sha256:$(sha256sum "$file" | cut -d' ' -f1)"
             jq -e --arg f "$file" --arg h "$expected" '.assets[] | select(.name==$f and .digest==$h)' assets.json
