@@ -1,4 +1,4 @@
-# Arquivo JW 1.0.2 para Windows
+# Arquivo JW 1.0.3 para Windows
 
 ## Primeira utilização
 
@@ -10,6 +10,7 @@
 ## Procurar e organizar
 
 - Use Ctrl+F e escreva palavras ou o início das palavras. A lista é filtrada enquanto escreve. Prima Enter ou clique em Pesquisar para selecionar o primeiro resultado. Limpe o campo para voltar a ver os itens dos filtros atuais. «animo» encontra «ânimo». «Sal 34:18» também encontra «Salmo 34:18». Esta equivalência ainda não abrange todos os livros.
+- A pesquisa inclui o título e o texto. No item aberto, as ocorrências ficam a amarelo e a atual aparece sublinhada em verde escuro. Use **Seguinte** ou **F3** para avançar e **Anterior** ou **Shift+F3** para recuar. Clique no contador para voltar à posição atual. A navegação recomeça no início depois da última ocorrência e funciona no modo de leitura.
 - Selecione **Filtros**. Em cada grupo escolha se é suficiente corresponder a uma opção ou se é preciso corresponder a todas. Os dois grupos combinam-se com a pesquisa.
 - Crie categorias em **Organizar**. Use uma barra para separar níveis, por exemplo Pastoreio/Encorajamento. A pesquisa por uma categoria existente inclui as suas subcategorias. As categorias funcionam por caminho. Renomear um caminho não renomeia automaticamente os descendentes.
 - Use Ctrl+N para criar e Ctrl+S para guardar no editor. O rascunho local recupera campos de texto. Guarde antes de sair para preservar também imagens, ligações e classificações.
