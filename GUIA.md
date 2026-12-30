@@ -1,4 +1,4 @@
-# Arquivo JW 1.0.4 para Windows
+# Arquivo JW 1.1.0 para Windows
 
 ## Primeira utilização
 
@@ -12,10 +12,10 @@
 - Use Ctrl+F e escreva palavras ou o início das palavras. A lista é filtrada enquanto escreve. Prima Enter ou clique em Pesquisar para selecionar o primeiro resultado. Limpe o campo para voltar a ver os itens dos filtros atuais. «animo» encontra «ânimo». «Sal 34:18» também encontra «Salmo 34:18». Esta equivalência ainda não abrange todos os livros.
 - A pesquisa inclui o título e o texto. No item aberto, as ocorrências ficam a amarelo e a atual aparece sublinhada em verde escuro. Use **Seguinte** ou **F3** para avançar e **Anterior** ou **Shift+F3** para recuar. Clique no contador para voltar à posição atual. A navegação recomeça no início depois da última ocorrência e funciona no modo de leitura.
 - Selecione **Filtros**. Em cada grupo escolha se é suficiente corresponder a uma opção ou se é preciso corresponder a todas. Os dois grupos combinam-se com a pesquisa.
-- Crie categorias em **Organizar**. Use uma barra para separar níveis, por exemplo Pastoreio/Encorajamento. A pesquisa por uma categoria existente inclui as suas subcategorias. As categorias funcionam por caminho. Renomear um caminho não renomeia automaticamente os descendentes.
+- Crie categorias em **Organizar**. Use uma barra para separar níveis, por exemplo Pastoreio/Encorajamento. A pesquisa por uma categoria existente inclui as suas subcategorias. Ao mover ou renomear uma categoria, as subcategorias acompanham a alteração.
 - Use Ctrl+N para criar e Ctrl+S para guardar no editor. O rascunho local recupera campos de texto. Guarde antes de sair para preservar também imagens, ligações e classificações.
 - Em **Imagens do item**, selecione vários ficheiros ou carregue um endereço direto de cada vez. Quando o site não autoriza a leitura, escolha uma cópia local. Arraste ou use Subir e Descer. **Tornar principal** não altera a sequência. Clique para ampliar, navegue com as setas e feche com Esc.
-- Para relacionar itens, expanda **Itens relacionados** e procure o título. **Categorias de consulta** permite indicar outras áreas sem classificar o item nelas.
+- Para relacionar itens, expanda **Itens relacionados** e procure o título. **Ver também** permite indicar outras áreas sem classificar o item nelas.
 - No fim do item, use o livro para entrar no modo de leitura, a impressora para imprimir ou as duas folhas para copiar. O botão vermelho com o caixote do lixo pede confirmação antes de eliminar.
 - A− e A+ ajustam a letra. A escala fica guardada. O modo de leitura oculta a navegação.
 
@@ -55,3 +55,18 @@ Na edição instalada, a aplicação atualiza o atalho no menu Iniciar. Na ediç
 ## Remoção
 
 Feche a aplicação antes de instalar outra versão. O instalador usa pastas de versão em %LOCALAPPDATA%\Programs\ArquivoJW e atualiza o atalho no menu Iniciar. Para retirar a aplicação, remova o atalho e essa pasta de programas. A biblioteca fica separada. Não elimine a pasta de dados se pretender conservar a biblioteca.
+
+## Organizar vários itens
+
+No editor, escolha uma ou mais categorias em **Onde deve aparecer?** e etiquetas em **Temas**. Use **Ver também** para criar uma ligação sem mudar a classificação. Na biblioteca, clique numa categoria ou etiqueta do item para filtrar.
+
+Use **Selecionar** para marcar itens. Pode selecionar os visíveis ou todos os resultados. Mudar os filtros limpa a seleção. Reveja a pré-visualização antes de confirmar. Mover retira apenas a categoria de origem. Retirar de uma categoria mantém o item na biblioteca. Eliminar apaga o item e as ligações para ele.
+
+Durante a pesquisa, ordene por **Mais ocorrências** ou **Menos ocorrências**. O total inclui o título e os restantes campos pesquisáveis. Ao clicar num endereço, confirme o domínio e o endereço completo antes de abrir o navegador. Também pode copiar o endereço ou cancelar.
+
+## Importar notas bíblicas
+
+1. Em **Importar e exportar → Notas do JW Library**, escolha uma cópia de segurança .jwlibrary de esquema 14 ou 16. O ficheiro original permanece intacto.
+2. Reveja as notas novas associadas a versículos, selecionadas inicialmente. Consulte também as notas de capítulo e as referências a confirmar. Verifique a referência antes de importar. As notas vazias são ignoradas.
+3. Escolha categorias e etiquetas. As etiquetas da origem são opcionais. Por defeito as notas ficam privadas, excluídas dos pacotes de partilha. As cópias de segurança incluem dados privados e devem ser protegidas.
+4. Confirme a seleção. A aplicação cria uma cópia de segurança antes de gravar. Ao repetir a importação, as notas idênticas são ignoradas. Compare as versões antes de substituir uma nota alterada, pois pode perder edições locais do texto. Uma nota ausente na nova cópia mantém-se na biblioteca.

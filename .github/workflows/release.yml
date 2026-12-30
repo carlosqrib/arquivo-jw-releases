@@ -33,6 +33,12 @@ jobs:
           if grep -Eiv '\.(dll|exe|json|pyz|dat|txt)$' contents; then exit 1; fi
           echo "Windows x64 · [Guia de utilização](https://github.com/$GH_REPO/blob/main/GUIA.md)" > notes
           echo >> notes
+          if [[ "$tag" == v1.1.0 ]]; then
+            echo "Organize subcategorias e altere vários itens de uma vez. Ordene a pesquisa por ocorrências e confirme os endereços antes de abrir o navegador." >> notes
+            echo >> notes
+            echo "Importe notas bíblicas de cópias do JW Library (esquemas 14 e 16). As notas ficam privadas por defeito. Consulte o [guia](https://github.com/carlosqrib/arquivo-jw-releases/blob/main/GUIA.md) antes de importar." >> notes
+            echo >> notes
+          fi
           if [[ "$tag" == v1.0.4 ]]; then
             echo "Os botões no fim dos itens têm ícones e cores diferentes para facilitar a leitura, a impressão e a cópia. A opção Eliminar está identificada a vermelho." >> notes
             echo >> notes
