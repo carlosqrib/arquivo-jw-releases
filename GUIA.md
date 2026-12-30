@@ -1,4 +1,4 @@
-# Arquivo JW 1.0.0 para Windows
+# Arquivo JW 1.0.1 para Windows
 
 ## Primeira utilização
 
@@ -40,6 +40,16 @@ A pasta de dados é %LOCALAPPDATA%\ArquivoJW. Contém arquivo.db, Imagens, Copia
 - Após processar, reveja as legendas. Guarde SRT ou VTT para os tempos, TXT para texto corrido ou **Criar item** para guardar a transcrição. As legendas com tempos são exportadas em separado.
 - Para usar IA, inicie o Ollama e escolha um modelo local em **Definições**. A aplicação liga a 127.0.0.1 na porta 11434. Teste primeiro um excerto curto. Confira referências e traduções antes de aceitar. O botão de resumo está no editor. Pode usar a biblioteca e o reconhecimento de voz sem Ollama.
 
-## Atualização e remoção
+## Atualizar a aplicação
+
+A versão 1.0.0 exige uma última atualização manual. Feche a aplicação e instale a [versão mais recente](https://github.com/carlosqrib/arquivo-jw-releases/releases/latest). Se usar a edição portátil, extraia o novo ZIP completo numa pasta separada e abra ArquivoJW.exe. A biblioteca fica no perfil do Windows e continua disponível.
+
+A partir da 1.0.1, **Definições → Atualizações** permite ligar ou desligar a consulta diária ao GitHub, ativa por defeito. A consulta usa a ligação à Internet e não envia os itens da biblioteca. Se a verificação falhar, a aplicação tenta novamente uma hora depois enquanto estiver aberta. Também pode escolher **Verificar atualizações** em Definições ou Acerca de.
+
+Quando surgir um aviso, escolha **Mais tarde** para o ocultar ou **Atualizar agora**. Guarde primeiro as legendas em edição. Depois da confirmação, a aplicação descarrega o ZIP Windows x64, compara o tamanho e o SHA-256 com os dados do GitHub e confere a versão. Cria uma cópia local da biblioteca antes de reiniciar. Esta verificação de integridade não substitui uma assinatura digital.
+
+Na edição instalada, a aplicação atualiza o atalho no menu Iniciar. Na edição portátil, passe a usar o executável da nova pasta indicada na confirmação. A pasta antiga fica disponível para regressar à versão anterior.
+
+## Remoção
 
 Feche a aplicação antes de instalar outra versão. O instalador usa pastas de versão em %LOCALAPPDATA%\Programs\ArquivoJW e atualiza o atalho no menu Iniciar. Para retirar a aplicação, remova o atalho e essa pasta de programas. A biblioteca fica separada. Não elimine a pasta de dados se pretender conservar a biblioteca.

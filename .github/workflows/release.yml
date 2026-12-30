@@ -33,6 +33,10 @@ jobs:
           if grep -Eiv '\.(dll|exe|json|pyz|dat|txt)$' contents; then exit 1; fi
           echo "Windows x64 · [Guia de utilização](https://github.com/$GH_REPO/blob/main/GUIA.md)" > notes
           echo >> notes
+          if [[ "$tag" == v1.0.1 ]]; then
+            echo "A versão 1.0.1 adiciona a verificação de novas versões e a atualização dentro da aplicação, com confirmação e cópia de segurança. Se usa a 1.0.0, feche-a e instale esta versão manualmente uma vez." >> notes
+            echo >> notes
+          fi
           echo "Escolha o instalador ou extraia o ZIP completo e abra ArquivoJW.exe. Distribuição sem assinatura digital." >> notes
           echo >> notes
           echo '### SHA-256' >> notes
