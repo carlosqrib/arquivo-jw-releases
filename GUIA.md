@@ -1,4 +1,10 @@
-# Arquivo JW 1.1.2 para Windows
+# Arquivo JW 1.1.3 para Windows
+
+## Visita guiada
+
+Na primeira abertura após instalar ou atualizar para a 1.1.3, escolha **Começar** para conhecer a aplicação em 12 passos. A visita usa exemplos e não altera as suas informações. Use **Anterior** e **Seguinte** ou as setas esquerda e direita. Use Tab para percorrer os botões e Enter para ativar o botão selecionado.
+
+Escolha **Saltar visita** ou prima Esc para sair. Depois de sair ou concluir, a visita deixa de aparecer automaticamente neste perfil. Para repetir, abra **Ajuda → Visita guiada** no menu lateral.
 
 ## Primeira utilização
 
