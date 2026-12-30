@@ -1,4 +1,4 @@
-# Arquivo JW 1.1.1 para Windows
+# Arquivo JW 1.1.2 para Windows
 
 ## Primeira utilização
 
@@ -41,6 +41,14 @@ A pasta de dados é %LOCALAPPDATA%\ArquivoJW. Contém arquivo.db, Imagens, Copia
 - Para reconhecimento local de voz é preciso Python 3.10 a 3.14 com o comando python disponível no PATH, faster-whisper instalado nesse Python e o modelo Systran/faster-whisper-small já em cache. A aplicação executa Python em modo isolado. Não descarrega modelos automaticamente. Para retomar, escolha o mesmo ficheiro e idioma. Os blocos concluídos são reutilizados.
 - Após processar, reveja as legendas. Guarde SRT ou VTT para os tempos, TXT para texto corrido ou **Criar item** para guardar a transcrição. As legendas com tempos são exportadas em separado.
 - Para usar IA, inicie o Ollama e escolha um modelo local em **Definições**. A aplicação liga a 127.0.0.1 na porta 11434. Teste primeiro um excerto curto. Confira referências e traduções antes de aceitar. O botão de resumo está no editor. Pode usar a biblioteca e o reconhecimento de voz sem Ollama.
+
+## Instalar e desinstalar no Windows
+
+Feche o Arquivo JW antes de executar o instalador Inno Setup. Instala apenas para o utilizador atual, mantém os dados da biblioteca e atualiza o atalho no menu Iniciar.
+
+Se usava uma versão até à 1.1.1, execute o novo instalador uma vez para registar a desinstalação em **Definições → Aplicações → Aplicações instaladas → Arquivo JW**. A atualização dentro da aplicação usa o ZIP e, por si só, não cria esse registo.
+
+A desinstalação retira os ficheiros instalados pelo Inno Setup e o atalho. Conserva a biblioteca, as imagens e as cópias de segurança. Pastas de versões anteriores ou instaladas separadamente pelo atualizador podem permanecer. A versão portátil funciona sem registo.
 
 ## Atualizar a aplicação
 
