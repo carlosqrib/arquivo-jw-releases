@@ -1,0 +1,45 @@
+# Arquivo JW 1.0.0 para Windows
+
+## Primeira utilização
+
+1. Abra **Instalar-ArquivoJW.exe** para instalar apenas para o seu utilizador. O assistente cria um atalho no menu Iniciar e pergunta se quer abrir a aplicação. O instalador ainda não tem assinatura digital.
+2. Para experimentar sem instalar, abra **ArquivoJW.exe**. Noutro computador, extraia todo o ZIP antes de abrir o executável. Mantenha os ficheiros juntos.
+3. Comece por **Novo item** ou **Importar e exportar → Importar pasta TXT**. Esta versão começa vazia. 
+4. A versão instalada e a versão extraída usam a mesma biblioteca do utilizador Windows. Não precisa de instalar o SDK ou o .NET. Precisa do Microsoft Edge WebView2 Runtime x64. A aplicação funciona sem ligação à Internet para a biblioteca, pesquisa e partilha local.
+
+## Procurar e organizar
+
+- Use Ctrl+F e escreva palavras ou o início das palavras. «animo» encontra «ânimo». «Sal 34:18» também encontra «Salmo 34:18». Esta equivalência ainda não abrange todos os livros.
+- Selecione **Filtros**. Em cada grupo escolha se é suficiente corresponder a uma opção ou se é preciso corresponder a todas. Os dois grupos combinam-se com a pesquisa.
+- Crie categorias em **Organizar**. Use uma barra para separar níveis, por exemplo Pastoreio/Encorajamento. A pesquisa por uma categoria existente inclui as suas subcategorias. As categorias funcionam por caminho. Renomear um caminho não renomeia automaticamente os descendentes.
+- Use Ctrl+N para criar e Ctrl+S para guardar no editor. O rascunho local recupera campos de texto. Guarde antes de sair para preservar também imagens, ligações e classificações.
+- Em **Imagens do item**, selecione vários ficheiros ou carregue um endereço direto de cada vez. Quando o site não autoriza a leitura, escolha uma cópia local. Arraste ou use Subir e Descer. **Tornar principal** não altera a sequência. Clique para ampliar, navegue com as setas e feche com Esc.
+- Para relacionar itens, expanda **Itens relacionados** e procure o título. **Categorias de consulta** permite indicar outras áreas sem classificar o item nelas.
+- A− e A+ ajustam a letra. A escala fica guardada. O modo de leitura oculta a navegação.
+
+## Importar o seu arquivo TXT
+
+Escolha a categoria de destino, a codificação e se quer incluir subpastas. Confirme os acentos na pré-visualização. Se necessário, mude a codificação e volte a escolher a pasta. A deteção automática tenta UTF-8 e depois Windows-1252. Os originais não são modificados. O limite é de 4 MB por ficheiro e 60 milhões de caracteres por seleção. Para volumes maiores, escolha subpastas.
+
+Textos iguais depois de uniformizar os espaços são ignorados. Pode acrescentar as categorias aos itens existentes. O cancelamento durante a análise ou a gravação evita uma importação parcial. Depois de uma interrupção pode repetir a importação.
+
+## Partilha e segurança
+
+**Exportar** permite escolher itens públicos, categorias, etiquetas, itens relacionados ou apenas a estrutura. Confirme a seleção. As imagens dos itens seguem no pacote. Os favoritos e os itens privados ficam excluídos. Um item público pode conter dados pessoais no texto ou na fotografia, pelo que deve rever o conteúdo.
+
+**Importar pacote** compara os identificadores e os conteúdos. Pode manter a versão local, usar a recebida, guardar ambas ou unir as associações. **Substituir toda a biblioteca** elimina também os itens privados da biblioteca ativa. Antes da alteração é criada uma cópia automática. Quando uma ligação aponta para um item que não foi enviado, pode ser resolvida numa importação posterior.
+
+**Cópias de segurança** cria uma cópia completa incluindo privados. Guarde-a num destino protegido, de preferência noutro disco. Use **Recuperar biblioteca anterior** para a última cópia automática ou **Restaurar de ficheiro** para uma cópia escolhida. As cópias e pacotes não têm cifragem. Os hashes verificam integridade, não a identidade de quem enviou o ficheiro. Limites por pacote de 1 GiB descomprimido, 128 MiB de JSON e 20 mil entradas.
+
+A pasta de dados é %LOCALAPPDATA%\ArquivoJW. Contém arquivo.db, Imagens, Copias, WebView e Retoma. O rascunho e as preferências ficam no perfil WebView. A cache de voz pode conter transcrições e áudio de operações interrompidas. As cópias de biblioteca incluem o conteúdo guardado, sem cache e sem rascunhos. Revise periodicamente o espaço ocupado por Copias e Retoma. Não partilhe a pasta inteira.
+
+## Multimédia e Ollama
+
+- **Transcrever → Escolher ficheiro** aceita SRT ou VTT diretamente. Para vídeo e áudio instale FFmpeg e FFprobe no PATH. Prefira uma faixa de texto em português se estiver disponível. Faixas gráficas não são convertidas para texto.
+- Para reconhecimento local de voz é preciso Python 3.10 a 3.14 com o comando python disponível no PATH, faster-whisper instalado nesse Python e o modelo Systran/faster-whisper-small já em cache. A aplicação executa Python em modo isolado. Não descarrega modelos automaticamente. Para retomar, escolha o mesmo ficheiro e idioma. Os blocos concluídos são reutilizados.
+- Após processar, reveja as legendas. Guarde SRT ou VTT para os tempos, TXT para texto corrido ou **Criar item** para guardar a transcrição. As legendas com tempos são exportadas em separado.
+- Para usar IA, inicie o Ollama e escolha um modelo local em **Definições**. A aplicação liga a 127.0.0.1 na porta 11434. Teste primeiro um excerto curto. Confira referências e traduções antes de aceitar. O botão de resumo está no editor. Pode usar a biblioteca e o reconhecimento de voz sem Ollama.
+
+## Atualização e remoção
+
+Feche a aplicação antes de instalar outra versão. O instalador usa pastas de versão em %LOCALAPPDATA%\Programs\ArquivoJW e atualiza o atalho no menu Iniciar. Para retirar a aplicação, remova o atalho e essa pasta de programas. A biblioteca fica separada. Não elimine a pasta de dados se pretender conservar a biblioteca.

@@ -1,0 +1,47 @@
+name: Publicar distribuição
+on:
+  push:
+    branches: ['entrega/v*']
+permissions:
+  contents: write
+concurrency: distribuicao-publica
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Validar anexos e publicar no GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          tag=${GITHUB_REF_NAME#entrega/}
+          [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          zip="ArquivoJW-${tag#v}-win-x64.zip"
+          exe=Instalar-ArquivoJW.exe
+          gh auth setup-git
+          git init -q
+          git remote add origin "https://github.com/$GH_REPO.git"
+          git fetch --depth=1 origin "$GITHUB_SHA"
+          git show "$GITHUB_SHA:$zip" > "$zip"
+          git show "$GITHUB_SHA:$exe" > "$exe"
+          unzip -tq "$zip"
+          unzip -Z1 "$zip" > contents
+          grep -Fxq ArquivoJW.exe contents
+          grep -Fxq voice.pyz contents
+          if grep -Eiv '\.(dll|exe|json|pyz|dat|txt)$' contents; then exit 1; fi
+          echo "Windows x64 · [Guia de utilização](https://github.com/$GH_REPO/blob/main/GUIA.md)" > notes
+          echo >> notes
+          echo "Escolha o instalador ou extraia o ZIP completo e abra ArquivoJW.exe. Distribuição sem assinatura digital." >> notes
+          echo >> notes
+          echo '### SHA-256' >> notes
+          sha256sum "$exe" "$zip" | sed 's/^/    /' >> notes
+          gh release create "$tag" --target main --draft --title "Arquivo JW ${tag#v}" --notes-file notes "$exe" "$zip"
+          gh release view "$tag" --json assets > assets.json
+          for file in "$exe" "$zip"; do
+            expected="sha256:$(sha256sum "$file" | cut -d' ' -f1)"
+            jq -e --arg f "$file" --arg h "$expected" '.assets[] | select(.name==$f and .digest==$h)' assets.json
+          done
+          gh release edit "$tag" --draft=false
+          gh api --method DELETE "repos/$GH_REPO/git/refs/heads/$GITHUB_REF_NAME"
