@@ -1,4 +1,4 @@
-# Arquivo JW 1.1.0 para Windows
+# Arquivo JW 1.1.1 para Windows
 
 ## Primeira utilização
 
@@ -60,7 +60,7 @@ Feche a aplicação antes de instalar outra versão. O instalador usa pastas de 
 
 No editor, escolha uma ou mais categorias em **Onde deve aparecer?** e etiquetas em **Temas**. Use **Ver também** para criar uma ligação sem mudar a classificação. Na biblioteca, clique numa categoria ou etiqueta do item para filtrar.
 
-Use **Selecionar** para marcar itens. Pode selecionar os visíveis ou todos os resultados. Mudar os filtros limpa a seleção. Reveja a pré-visualização antes de confirmar. Mover retira apenas a categoria de origem. Retirar de uma categoria mantém o item na biblioteca. Eliminar apaga o item e as ligações para ele.
+Use **Selecionar vários** e clique nos cartões ou nas caixas. Também pode começar com **Ctrl + clique**. Com o teclado, use Tab e Espaço. Em **Ações em lote → Tornar privado**, reveja os itens e confirme. Os itens privados ficam excluídos das próximas partilhas. Pode selecionar os visíveis ou todos os resultados. Mudar os filtros limpa a seleção. Reveja a pré-visualização antes de confirmar. Mover retira apenas a categoria de origem. Retirar de uma categoria mantém o item na biblioteca. Eliminar apaga o item e as ligações para ele.
 
 Durante a pesquisa, ordene por **Mais ocorrências** ou **Menos ocorrências**. O total inclui o título e os restantes campos pesquisáveis. Ao clicar num endereço, confirme o domínio e o endereço completo antes de abrir o navegador. Também pode copiar o endereço ou cancelar.
 
@@ -68,5 +68,5 @@ Durante a pesquisa, ordene por **Mais ocorrências** ou **Menos ocorrências**. 
 
 1. Em **Importar e exportar → Notas do JW Library**, escolha uma cópia de segurança .jwlibrary de esquema 14 ou 16. O ficheiro original permanece intacto.
 2. Reveja as notas novas associadas a versículos, selecionadas inicialmente. Consulte também as notas de capítulo e as referências a confirmar. Verifique a referência antes de importar. As notas vazias são ignoradas.
-3. Escolha categorias e etiquetas. As etiquetas da origem são opcionais. Por defeito as notas ficam privadas, excluídas dos pacotes de partilha. As cópias de segurança incluem dados privados e devem ser protegidas.
+3. Escolha categorias e etiquetas. A opção de associar etiquetas vem marcada. A aplicação reutiliza as existentes e cria as que faltam. Desmarque a opção para ignorar as etiquetas da origem. Por defeito as notas ficam privadas, excluídas dos pacotes de partilha. As cópias de segurança incluem dados privados e devem ser protegidas.
 4. Confirme a seleção. A aplicação cria uma cópia de segurança antes de gravar. Ao repetir a importação, as notas idênticas são ignoradas. Compare as versões antes de substituir uma nota alterada, pois pode perder edições locais do texto. Uma nota ausente na nova cópia mantém-se na biblioteca.

@@ -33,6 +33,10 @@ jobs:
           if grep -Eiv '\.(dll|exe|json|pyz|dat|txt)$' contents; then exit 1; fi
           echo "Windows x64 · [Guia de utilização](https://github.com/$GH_REPO/blob/main/GUIA.md)" > notes
           echo >> notes
+          if [[ "$tag" == v1.1.1 ]]; then
+            echo "O botão Selecionar vários está em destaque e também pode usar Ctrl + clique. Em Ações em lote, escolha Tornar privado. A importação do JW Library associa etiquetas por defeito e cria as que faltam. Melhorámos o foco do teclado e os seletores com letra a 200% e simplificámos a barra lateral." >> notes
+            echo >> notes
+          fi
           if [[ "$tag" == v1.1.0 ]]; then
             echo "Organize subcategorias e altere vários itens de uma vez. Ordene a pesquisa por ocorrências e confirme os endereços antes de abrir o navegador." >> notes
             echo >> notes
