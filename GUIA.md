@@ -1,4 +1,4 @@
-# Arquivo JW 1.1.4 para Windows
+# Arquivo JW 1.2.0 para Windows
 
 ## Visita guiada
 
@@ -24,6 +24,31 @@ Escolha **Saltar visita** ou prima Esc para sair. Depois de sair ou concluir, a 
 - Para relacionar itens, expanda **Itens relacionados** e procure o título. **Ver também** permite indicar outras áreas sem classificar o item nelas.
 - No fim do item, use o livro para entrar no modo de leitura, a impressora para imprimir ou as duas folhas para copiar. O botão vermelho com o caixote do lixo pede confirmação antes de eliminar.
 - A− e A+ ajustam a letra. A escala fica guardada. O modo de leitura oculta a navegação.
+
+## Pesquisa avançada e organização
+
+- Em Biblioteca, escreva `"paz interior"` para procurar uma frase exata num campo. Combine termos com **E** (todos), **OU** (qualquer) e exclua com `-termo` ou `-"frase"`. Os operadores em maiúsculas distinguem-se das palavras normais. Por exemplo: `ânimo OU esperança -desânimo`.
+- Em **Pesquisas e recentes**, guarde a pesquisa atual com os filtros, ordenação e referência bíblica. Volte a abrir pesquisas e itens recentes ou limpe apenas o histórico. As preferências e o histórico são locais; os itens privados não aparecem na lista de itens recentes.
+- Em **Organizar → Encontrar duplicados**, reveja candidatos por coincidência de conteúdo (texto, transcrição, imagem ou título coincidente), compare dois itens e escolha o que conservar quando os campos diferem. A união agrega classificações, favoritos, imagens e ligações, mantendo a identidade do primeiro item e a privacidade se qualquer um era privado. É criada uma cópia antes da alteração. Notas com origens diferentes ou revisões diferentes do JW Library não podem ser juntas automaticamente.
+- Em **Organizar**, escolha **Cor e ícone** em cada categoria.
+
+## Aparência e pérola do dia
+
+Em **Definições → Aparência e apresentação**, escolha o tema claro, escuro ou alto contraste. O botão **Ocultar menu/Mostrar menu** recupera a navegação. Na Biblioteca escolha **Lista**, **Cartões** ou **Tabela** e ajuste a largura das colunas. As preferências são deste computador. A pérola do dia usa uma nota pública com texto, mantém a escolha durante o dia e nunca mostra itens privados; pode desativá-la nas definições.
+
+## Índice bíblico
+
+O editor e as importações reconhecem referências em português, abreviaturas e intervalos, por exemplo `Jo 3:16, 18-21; Sal 34:18` ou `Mt 5-7`. Reveja as referências reconhecidas no editor. Cada item pode ter várias referências estruturadas.
+
+Em Biblioteca, abra **Índice bíblico**. Selecione livro, capítulo e versículo ou escreva uma passagem para filtrar, em conjunto com os restantes filtros de pesquisa. O índice mostra contagens dos itens associados e intervalos; nos intervalos entre capítulos, estão visíveis os limites explícitos. Uma nota associada apenas a um capítulo não é tratada como referência a um versículo específico. Confirme referências incertas. Pode copiar as referências ou abrir o capítulo inicial no jw.org; a abertura direta na aplicação JW Library depende do suporte do sistema.
+
+## Cópias de segurança automáticas
+
+Em **Importar e exportar → Cópias de segurança**, ative o agendamento, escolha uma pasta protegida, periodicidade diária (24 horas) ou semanal (7 dias) e quantas cópias manter (1 a 100). A primeira execução e as cópias em atraso ocorrem após abrir a aplicação; o agendamento funciona apenas enquanto o Arquivo JW está aberto. Pode executar imediatamente e consultar o último sucesso ou erro. A aplicação só remove cópias automáticas próprias verificadas; não apaga cópias manuais nem ficheiros alterados ou de outros programas. As cópias incluem itens privados e imagens e não são cifradas.
+
+## Modo de orador
+
+Abra um item e escolha **Modo de orador**, ou selecione vários itens na Biblioteca para criar uma sessão temporária pela ordem dos resultados. A janela mostra o conteúdo sem alterar a biblioteca. Pode alternar o tema, o tamanho da letra e o ecrã inteiro, passar ao item anterior/seguinte, definir a duração (1–300 minutos), iniciar, pausar ou repor o cronómetro e ver o tempo restante ou excedido. Prima Esc para sair e recuperar o foco. A sessão não cria uma preparação persistente.
 
 ## Importar documentos
 
