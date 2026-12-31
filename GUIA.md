@@ -1,4 +1,4 @@
-# Arquivo JW 1.1.3 para Windows
+# Arquivo JW 1.1.4 para Windows
 
 ## Visita guiada
 
@@ -10,7 +10,7 @@ Escolha **Saltar visita** ou prima Esc para sair. Depois de sair ou concluir, a 
 
 1. Abra **Instalar-ArquivoJW.exe** para instalar apenas para o seu utilizador. O assistente cria um atalho no menu Iniciar e pergunta se quer abrir a aplicação. O instalador ainda não tem assinatura digital.
 2. Para experimentar sem instalar, abra **ArquivoJW.exe**. Noutro computador, extraia todo o ZIP antes de abrir o executável. Mantenha os ficheiros juntos.
-3. Comece por **Novo item** ou **Importar e exportar → Importar pasta TXT**. Esta versão começa vazia. 
+3. Comece por **Novo item** ou **Importar e exportar → Importar documentos**. Esta versão começa vazia. 
 4. A versão instalada e a versão extraída usam a mesma biblioteca do utilizador Windows. Não precisa de instalar o SDK ou o .NET. Precisa do Microsoft Edge WebView2 Runtime x64. A aplicação funciona sem ligação à Internet para a biblioteca, pesquisa e partilha local.
 
 ## Procurar e organizar
@@ -25,11 +25,15 @@ Escolha **Saltar visita** ou prima Esc para sair. Depois de sair ou concluir, a 
 - No fim do item, use o livro para entrar no modo de leitura, a impressora para imprimir ou as duas folhas para copiar. O botão vermelho com o caixote do lixo pede confirmação antes de eliminar.
 - A− e A+ ajustam a letra. A escala fica guardada. O modo de leitura oculta a navegação.
 
-## Importar o seu arquivo TXT
+## Importar documentos
 
-Escolha a categoria de destino, a codificação e se quer incluir subpastas. Confirme os acentos na pré-visualização. Se necessário, mude a codificação e volte a escolher a pasta. A deteção automática tenta UTF-8 e depois Windows-1252. Os originais não são modificados. O limite é de 4 MB por ficheiro e 60 milhões de caracteres por seleção. Para volumes maiores, escolha subpastas.
+Em **Importar e exportar → Importar documentos**, escolha a categoria de destino e selecione uma pasta (opcionalmente com subpastas) ou um ou vários ficheiros. Pode misturar TXT, Word (.docx), PDF com texto selecionável, Markdown (.md/.markdown) e HTML (.html/.htm).
 
-Textos iguais depois de uniformizar os espaços são ignorados. Pode acrescentar as categorias aos itens existentes. O cancelamento durante a análise ou a gravação evita uma importação parcial. Depois de uma interrupção pode repetir a importação.
+Cada ficheiro gera um item cujo título é o nome do ficheiro. Revise o texto e os erros na pré-visualização antes de confirmar. A aplicação extrai texto localmente, sem enviar os documentos, executar código HTML, carregar imagens externas ou modificar os originais. A formatação avançada e as imagens não são conservadas. Os PDFs digitalizados sem texto necessitam de OCR; documentos Word antigos (.doc) devem ser convertidos para .docx. Para documentos com páginas digitalizadas e texto misto, reveja as páginas que contêm imagens.
+
+Para TXT, Markdown e HTML, pode escolher a codificação; a deteção automática tenta UTF-8 e depois Windows-1252. Limites: 4 MB por ficheiro de texto, 32 MB por DOCX/PDF, 4 milhões de caracteres extraídos por documento e 60 milhões por seleção. Para volumes maiores, escolha subpastas.
+
+Textos iguais depois de uniformizar os espaços são ignorados. Pode acrescentar categorias aos itens existentes ou escolher importar os novos itens como privados. A gravação é transacional e cria uma cópia automática da biblioteca existente. Se cancelar, pode repetir sem duplicar.
 
 ## Partilha e segurança
 
