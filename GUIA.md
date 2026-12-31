@@ -1,4 +1,4 @@
-# Arquivo JW 1.2.0 para Windows
+# Arquivo JW 1.3.0 para Windows
 
 ## Visita guiada
 
@@ -19,7 +19,7 @@ Escolha **Saltar visita** ou prima Esc para sair. Depois de sair ou concluir, a 
 - A pesquisa inclui o título e o texto. No item aberto, as ocorrências ficam a amarelo e a atual aparece sublinhada em verde escuro. Use **Seguinte** ou **F3** para avançar e **Anterior** ou **Shift+F3** para recuar. Clique no contador para voltar à posição atual. A navegação recomeça no início depois da última ocorrência e funciona no modo de leitura.
 - Selecione **Filtros**. Em cada grupo escolha se é suficiente corresponder a uma opção ou se é preciso corresponder a todas. Os dois grupos combinam-se com a pesquisa.
 - Crie categorias em **Organizar**. Use uma barra para separar níveis, por exemplo Pastoreio/Encorajamento. A pesquisa por uma categoria existente inclui as suas subcategorias. Ao mover ou renomear uma categoria, as subcategorias acompanham a alteração.
-- Use Ctrl+N para criar e Ctrl+S para guardar no editor. O rascunho local recupera campos de texto. Guarde antes de sair para preservar também imagens, ligações e classificações.
+- Use Ctrl+N para criar e Ctrl+S para guardar no editor. O rascunho local recupera campos de texto e formatação. Guarde antes de sair para preservar também imagens, ligações e classificações.
 - Em **Imagens do item**, selecione vários ficheiros ou carregue um endereço direto de cada vez. Quando o site não autoriza a leitura, escolha uma cópia local. Arraste ou use Subir e Descer. **Tornar principal** não altera a sequência. Clique para ampliar, navegue com as setas e feche com Esc.
 - Para relacionar itens, expanda **Itens relacionados** e procure o título. **Ver também** permite indicar outras áreas sem classificar o item nelas.
 - No fim do item, use o livro para entrar no modo de leitura, a impressora para imprimir ou as duas folhas para copiar. O botão vermelho com o caixote do lixo pede confirmação antes de eliminar.
@@ -44,7 +44,7 @@ Em Biblioteca, abra **Índice bíblico**. Selecione livro, capítulo e versícul
 
 ## Cópias de segurança automáticas
 
-Em **Importar e exportar → Cópias de segurança**, ative o agendamento, escolha uma pasta protegida, periodicidade diária (24 horas) ou semanal (7 dias) e quantas cópias manter (1 a 100). A primeira execução e as cópias em atraso ocorrem após abrir a aplicação; o agendamento funciona apenas enquanto o Arquivo JW está aberto. Pode executar imediatamente e consultar o último sucesso ou erro. A aplicação só remove cópias automáticas próprias verificadas; não apaga cópias manuais nem ficheiros alterados ou de outros programas. As cópias incluem itens privados e imagens e não são cifradas.
+Em **Importar e exportar → Cópias de segurança**, ative o agendamento, escolha uma pasta protegida, periodicidade diária (24 horas) ou semanal (7 dias) e quantas cópias manter (1 a 100). A primeira execução e as cópias em atraso ocorrem após abrir a aplicação; o agendamento funciona apenas enquanto o Arquivo JW está aberto. Pode executar imediatamente e consultar o último sucesso ou erro. A aplicação só remove cópias automáticas próprias verificadas; não apaga cópias manuais nem ficheiros alterados ou de outros programas. As cópias incluem itens privados, imagens e anexos; são cifradas quando a proteção local estiver ativa.
 
 ## Modo de orador
 
@@ -62,13 +62,13 @@ Textos iguais depois de uniformizar os espaços são ignorados. Pode acrescentar
 
 ## Partilha e segurança
 
-**Exportar** permite escolher itens públicos, categorias, etiquetas, itens relacionados ou apenas a estrutura. Confirme a seleção. As imagens dos itens seguem no pacote. Os favoritos e os itens privados ficam excluídos. Um item público pode conter dados pessoais no texto ou na fotografia, pelo que deve rever o conteúdo.
+**Exportar** permite escolher itens públicos, categorias, etiquetas, itens relacionados ou apenas a estrutura. Confirme a seleção. As imagens e anexos dos itens selecionados seguem no pacote. Os favoritos e os itens privados ficam excluídos. Um item público pode conter dados pessoais no texto ou na fotografia, pelo que deve rever o conteúdo.
 
 **Importar pacote** compara os identificadores e os conteúdos. Pode manter a versão local, usar a recebida, guardar ambas ou unir as associações. **Substituir toda a biblioteca** elimina também os itens privados da biblioteca ativa. Antes da alteração é criada uma cópia automática. Quando uma ligação aponta para um item que não foi enviado, pode ser resolvida numa importação posterior.
 
-**Cópias de segurança** cria uma cópia completa incluindo privados. Guarde-a num destino protegido, de preferência noutro disco. Use **Recuperar biblioteca anterior** para a última cópia automática ou **Restaurar de ficheiro** para uma cópia escolhida. As cópias e pacotes não têm cifragem. Os hashes verificam integridade, não a identidade de quem enviou o ficheiro. Limites por pacote de 1 GiB descomprimido, 128 MiB de JSON e 20 mil entradas.
+**Cópias de segurança** cria uma cópia completa incluindo privados. Guarde-a num destino protegido, de preferência noutro disco. Use **Recuperar biblioteca anterior** para a última cópia automática ou **Restaurar de ficheiro** para uma cópia escolhida. Os pacotes de partilha não têm cifragem. A cifragem de cópias completas depende da proteção local ou da opção portátil cifrada. Os hashes verificam integridade, não a identidade de quem enviou o ficheiro. Limites por pacote de 1 GiB descomprimido, 128 MiB de JSON e 20 mil entradas.
 
-A pasta de dados é %LOCALAPPDATA%\ArquivoJW. Contém arquivo.db, Imagens, Copias, WebView e Retoma. O rascunho e as preferências ficam no perfil WebView. A cache de voz pode conter transcrições e áudio de operações interrompidas. As cópias de biblioteca incluem o conteúdo guardado, sem cache e sem rascunhos. Revise periodicamente o espaço ocupado por Copias e Retoma. Não partilhe a pasta inteira.
+A pasta de dados é %LOCALAPPDATA%\ArquivoJW. Contém arquivo.db, Imagens, Copias, WebView e Retoma. Os rascunhos, modelos, pesquisas e preferências visuais são guardados no armazenamento local da biblioteca; preferências não sensíveis de interface e atualização permanecem no perfil WebView. A cache de voz pode conter transcrições e áudio de operações interrompidas. As cópias de biblioteca incluem o conteúdo guardado, sem cache e sem rascunhos. Revise periodicamente o espaço ocupado por Copias e Retoma. Não partilhe a pasta inteira.
 
 ## Multimédia e Ollama
 
@@ -93,7 +93,7 @@ A partir da 1.0.1, **Definições → Atualizações** permite ligar ou desligar
 
 Quando surgir um aviso, escolha **Mais tarde** para o ocultar ou **Atualizar agora**. Guarde primeiro as legendas em edição. Depois da confirmação, a aplicação descarrega o ZIP Windows x64, compara o tamanho e o SHA-256 com os dados do GitHub e confere a versão. Cria uma cópia local da biblioteca antes de reiniciar. Esta verificação de integridade não substitui uma assinatura digital.
 
-Na edição instalada, a aplicação atualiza o atalho no menu Iniciar. Na edição portátil, passe a usar o executável da nova pasta indicada na confirmação. A pasta antiga fica disponível para regressar à versão anterior.
+Na edição instalada, a aplicação atualiza o atalho no menu Iniciar. Na edição portátil, passe a usar o executável da nova pasta indicada na confirmação. A pasta antiga fica disponível para regressar à versão anterior, exceto quando a cifragem local está ativa: versões anteriores à 1.3.0 não conseguem abrir a biblioteca cifrada.
 
 ## Remoção
 
@@ -113,3 +113,39 @@ Durante a pesquisa, ordene por **Mais ocorrências** ou **Menos ocorrências**. 
 2. Reveja as notas novas associadas a versículos, selecionadas inicialmente. Consulte também as notas de capítulo e as referências a confirmar. Verifique a referência antes de importar. As notas vazias são ignoradas.
 3. Escolha categorias e etiquetas. A opção de associar etiquetas vem marcada. A aplicação reutiliza as existentes e cria as que faltam. Desmarque a opção para ignorar as etiquetas da origem. Por defeito as notas ficam privadas, excluídas dos pacotes de partilha. As cópias de segurança incluem dados privados e devem ser protegidas.
 4. Confirme a seleção. A aplicação cria uma cópia de segurança antes de gravar. Ao repetir a importação, as notas idênticas são ignoradas. Compare as versões antes de substituir uma nota alterada, pois pode perder edições locais do texto. Uma nota ausente na nova cópia mantém-se na biblioteca.
+
+## Editor formatado e modelos
+
+Em **Novo item** ou **Editar item**, selecione texto e use negrito, itálico, sublinhado, realce colorido, títulos, alinhamento, listas ou tabela. Alterne para **Texto simples** se preferir. O texto simples correspondente à formatação continua pesquisável. Use Desfazer/Refazer no editor. O rascunho de texto é guardado automaticamente; **Guardar item** confirma a edição completa, incluindo imagens, anexos, ligações e classificações. Os rascunhos e modelos são locais; não são enviados nos pacotes nem incluídos nas cópias completas da biblioteca.
+
+Em **Versões anteriores do texto**, pode pré-visualizar e restaurar uma versão para o rascunho antes de guardar. Mantém até 10 versões e até dois milhões de caracteres por item; não é uma cópia integral de imagens ou classificações. As versões anteriores não seguem nos pacotes públicos. Em **Modelos de item**, insira uma estrutura de ilustração ou pérola, ou crie, edite e elimine os seus próprios modelos de texto.
+
+## Itens por passagem e autoria
+
+Abra um item com referências e expanda **Outros itens e ilustrações associados às passagens**. Escolha uma passagem; as associações usam referências e intervalos guardados, não uma pesquisa externa. Itens privados estão excluídos por defeito, podendo ser incluídos apenas nesta consulta local. O editor tem campos **Autor original** e **Fonte original ou origem documental**: preencha quando conhecidos; o nome do ficheiro importado é uma indicação documental, não uma identificação automática do autor.
+
+## Anexos PDF e excertos
+
+Arraste documentos suportados para a aplicação para os analisar antes de importar. No editor, arraste PDFs, ou use **Anexos PDF**; ficam associados ao item e integram as cópias e, para itens públicos selecionados, os pacotes de partilha. A aplicação valida o PDF sem abrir conteúdo ativo. Limites: 8 anexos por item, 16 MB por PDF, 48 MB e 512 ficheiros na biblioteca; também há um limite total de JSON para manter a cópia segura. Para guardar uma cópia externa de um anexo privado, confirme o aviso: o ficheiro externo não está cifrado.
+
+Em Transcrever, arraste um ficheiro multimédia ou escolha-o como antes. Depois de obter legendas, defina o início e fim do excerto pelas linhas e escolha guardar como item. O nome do original e os tempos ficam associados, sem copiar o vídeo ou áudio. Revise o texto antes de guardar.
+
+## Exportar preparação e partilhar por data
+
+Abra um item, selecione vários itens na Biblioteca ou utilize o modo de orador, e escolha **Exportar preparação**. Escolha o título e PDF ou Word (.docx). Exporta texto, referências, autor e fonte, descrições de imagens, nomes de anexos e indicação de excertos, sem incorporar as imagens, ficheiros ou formatação visual avançada. Não cria uma preparação persistente. O PDF usa uma fonte do Windows para português; perante caracteres não suportados, use Word. Limite de 500 itens e 500 mil caracteres. Por defeito exclui privados; a inclusão de privados exige escolha e confirmação, porque ambos os ficheiros são externos e não cifrados.
+
+Na partilha, **Itens novos ou alterados desde** aplica a data local inclusive aos itens e aos relacionados. Só itens públicos são elegíveis. Alterações do conteúdo ou classificações contam; marcar favorito não conta. Para itens anteriores a esta versão usa a data existente. A estrutura de categorias é independente da data.
+
+## Cifragem local opcional
+
+Em **Importar e exportar → Cópias de segurança → Proteção local da biblioteca**, ative a proteção se quiser cifrar dados locais. A aplicação usa AES-GCM com a chave protegida pela conta Windows (DPAPI), cifra a biblioteca inteira, incluindo privados, anexos, imagens e preferências protegidas, e cria o índice de pesquisa em memória. A ativação exige primeiro criar e verificar uma cópia portátil cifrada por palavra-passe. Guarde-a e a palavra-passe em locais seguros, separados. Depois da ativação, versões antigas não conseguem abrir a biblioteca cifrada.
+
+Com a proteção ativa, as cópias normais e agendadas são cifradas e exigem a conta Windows original. Para mudar de computador use **Guardar cópia portátil cifrada**; a palavra-passe não fica guardada na aplicação. As cópias antigas continuam legíveis e não são apagadas automaticamente. A opção **Guardar cópia compatível sem cifra** exige confirmação, inclui privados e deve ser guardada apenas num destino protegido. Se perder a chave Windows, conserve a pasta de dados original e use a cópia portátil e palavra-passe numa biblioteca nova. Ative também a proteção local no novo perfil; enquanto estiver desativada, os dados restaurados ficam em texto legível no disco. As cópias incluem os itens guardados, não rascunhos, modelos, histórico de pesquisa ou outras preferências locais.
+
+A cifragem não bloqueia a aplicação nem impede o acesso por quem utiliza a mesma conta Windows. Não protege originais, ficheiros exportados, cópias antigas, cache de retoma da transcrição, memória ou vestígios anteriores no disco. Para proteção adicional utilize a segurança da conta e cifragem integral do disco. Se a migração ficar incompleta, conserve a cópia de recuperação, liberte espaço e volte a abrir a aplicação; nunca substitua a chave ou apague a biblioteca sem uma cópia verificada.
+
+## Sugestões e pesquisa em linguagem natural (Ollama)
+
+Com o Ollama local iniciado e um modelo local instalado, use **Sugestões de organização** no editor. Reveja o título, as etiquetas e categorias sugeridos e selecione o que quer aplicar. A biblioteca só muda ao guardar. Em Biblioteca, utilize **Pesquisa em linguagem natural** para formular uma pergunta; a aplicação procura candidatos na biblioteca e permite abrir os itens originais. A IA não cria citações nem afirma que os candidatos são conteúdo bíblico oficial. Os excertos, referências e fontes apresentados vêm dos itens guardados; confira-os na origem.
+
+A pesquisa IA é limitada a um conjunto de candidatos locais, não substitui a pesquisa normal, e não guarda a pergunta no histórico. O acesso utiliza apenas o endpoint local e tenta excluir modelos remotos. Conteúdo privado permanece excluído por defeito; a sua inclusão requer autorização explícita por pedido. Não utilize um Ollama ou modelo de origem não confiável. A qualidade das sugestões depende do modelo e deve ser revista.
